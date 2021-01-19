@@ -175,3 +175,5 @@ class TestInputStoryContentVideoWithoutRequest(InputStoryContentVideoTestBase):
         )
         value = getattr(inst, field)
         assert value is None
+
+# updated 2021-01-19T17:57:47
