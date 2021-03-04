@@ -260,3 +260,5 @@ class ChatAdministratorRights(TelegramObject):
         .. versionadded:: 20.0
         """
         return cls(*(False,) * len(cls.__slots__))
+
+# updated 2021-03-04T22:02:30
