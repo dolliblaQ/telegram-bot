@@ -124,3 +124,5 @@ class ChatMemberHandler(BaseHandler[Update, CCT, RT]):
         if self.chat_member_types == self.CHAT_MEMBER:
             return bool(update.chat_member)
         return bool(update.my_chat_member)
+
+# updated 2021-04-05T22:37:28
