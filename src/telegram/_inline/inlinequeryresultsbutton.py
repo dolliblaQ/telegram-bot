@@ -114,3 +114,5 @@ class InlineQueryResultsButton(TelegramObject):
         constants.InlineQueryResultsButtonLimit.MAX_START_PARAMETER_LENGTH
     )
     """:const:`telegram.constants.InlineQueryResultsButtonLimit.MAX_START_PARAMETER_LENGTH`"""
+
+# updated 2021-05-25T08:39:27
