@@ -58,3 +58,5 @@ class TestReplyKeyboardRemoveWithRequest(ReplyKeyboardRemoveTestBase):
     ):
         message = await bot.send_message(chat_id, "Text", reply_markup=reply_keyboard_remove)
         assert message.text == "Text"
+
+# updated 2021-07-16T22:00:32
