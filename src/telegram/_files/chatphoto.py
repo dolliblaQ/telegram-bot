@@ -175,3 +175,5 @@ class ChatPhoto(TelegramObject):
 
     .. versionadded:: 20.0
     """
+
+# updated 2022-08-06T14:16:59
