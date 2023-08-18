@@ -111,3 +111,5 @@ class Venue(TelegramObject):
         data["location"] = de_json_optional(data.get("location"), Location, bot)
 
         return super().de_json(data=data, bot=bot)
+
+# updated 2023-08-18T03:37:28
