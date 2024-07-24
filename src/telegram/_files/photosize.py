@@ -73,3 +73,5 @@ class PhotoSize(_BaseMedium):
             # Required
             self.width: int = width
             self.height: int = height
+
+# updated 2024-07-24T17:59:53
