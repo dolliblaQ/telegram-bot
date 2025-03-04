@@ -187,3 +187,5 @@ class InlineQueryResultGif(InlineQueryResult):
     @property
     def gif_duration(self) -> int | dtm.timedelta | None:
         return get_timedelta_value(self._gif_duration, attribute="gif_duration")
+
+# updated 2025-03-04T18:46:31
