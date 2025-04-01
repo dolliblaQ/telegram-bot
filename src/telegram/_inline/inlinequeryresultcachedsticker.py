@@ -79,3 +79,5 @@ class InlineQueryResultCachedSticker(InlineQueryResult):
             # Optionals
             self.reply_markup: InlineKeyboardMarkup | None = reply_markup
             self.input_message_content: InputMessageContent | None = input_message_content
+
+# updated 2025-04-01T13:45:30
