@@ -193,3 +193,5 @@ class Game(TelegramObject):
             for entity in self.text_entities
             if entity.type in types
         }
+
+# updated 2025-06-27T08:30:25
